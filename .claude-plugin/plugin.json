@@ -1,0 +1,27 @@
+{
+  "name": "seo-ai-visibility-toolkit",
+  "displayName": "SEO & AI Visibility Toolkit - Automations.app",
+  "version": "1.0.0",
+  "description": "120 independent, evidence-driven SEO, AEO and GEO specialist skills for search performance diagnosis, technical SEO, Core Web Vitals, content strategy, AI citations, ecommerce, localization and release QA. No connection required; supplied artifacts work offline.",
+  "author": {
+    "name": "Automations.app",
+    "url": "https://automations.app/"
+  },
+  "homepage": "https://automations.app/",
+  "repository": "https://github.com/email-marketing-skills-hub/seo-ai-visibility-toolkit",
+  "license": "MIT",
+  "keywords": [
+    "SEO",
+    "AI visibility",
+    "AEO",
+    "GEO",
+    "technical SEO",
+    "Google Search Console",
+    "Core Web Vitals",
+    "ecommerce SEO",
+    "AI search",
+    "content strategy",
+    "search reporting",
+    "agent skills"
+  ]
+}
