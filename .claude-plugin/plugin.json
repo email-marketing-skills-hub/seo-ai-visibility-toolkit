@@ -23,5 +23,6 @@
     "content strategy",
     "search reporting",
     "agent skills"
-  ]
+  ],
+  "icon": "./.claude-plugin/icon.png"
 }

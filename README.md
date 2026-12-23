@@ -2,6 +2,8 @@
 
 **If this toolkit helps your work, give the repository a star ⭐.**
 
+![SEO and AI Visibility Toolkit cover](assets/cover.png)
+
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
 
 120 original, evidence-driven agent skills for search engine optimization (SEO), answer engine optimization (AEO), generative engine optimization (GEO), AI search visibility and commercial measurement. Each skill handles a specific decision or deliverable, from reconciling Search Console totals and debugging a mobile performance trace to validating a product offer, reviewing a documented AI citation, and preparing a scoped implementation ticket. The toolkit adds narrow execution and validation workflows alongside broad site audits rather than performing an unrestricted audit on every request.
