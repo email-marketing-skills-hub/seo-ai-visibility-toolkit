@@ -1,7 +1,7 @@
 {
   "name": "seo-ai-visibility-toolkit",
-  "displayName": "SEO & AI Visibility Toolkit - Automations.app",
-  "version": "1.0.1",
+  "displayName": "SEO Toolkit & AI Visibility - Automations.app",
+  "version": "1.0.2",
   "description": "120 SEO, AEO and GEO skills for search measurement, technical SEO, content and AI visibility. Instruction-only, no built-in network client or telemetry. Your AI host may process inputs remotely; optional authorized tools may send queries, URLs or report parameters to selected providers.",
   "author": {
     "name": "Automations.app",

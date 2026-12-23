@@ -1,4 +1,4 @@
-# SEO & AI Visibility Toolkit - Automations.app
+# SEO Toolkit & AI Visibility - Automations.app
 
 **If this toolkit helps your work, give the repository a star ⭐.**
 
