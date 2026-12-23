@@ -8,7 +8,15 @@
 
 120 original, evidence-driven agent skills for search engine optimization (SEO), answer engine optimization (AEO), generative engine optimization (GEO), AI search visibility and commercial measurement. Each skill handles a specific decision or deliverable, from reconciling Search Console totals and debugging a mobile performance trace to validating a product offer, reviewing a documented AI citation, and preparing a scoped implementation ticket. The toolkit adds narrow execution and validation workflows alongside broad site audits rather than performing an unrestricted audit on every request.
 
-Use it with supplied exports, public pages, screenshots, sanitized HTML and traces, content drafts, authorized aggregate reports or already permitted read-only tools. Installation doesn't register an account, configure an MCP server, authorize a provider, grant access, make a payment or start an external request. The skills do not promise rankings, citations or conversion gains. No paid connection is required to use supplied evidence.
+Use supplied exports, public pages, screenshots, sanitized HTML and traces, content drafts, authorized aggregate reports or permitted read-only tools. No connector or paid data-source connection is required to use supplied evidence. The skills do not promise rankings, citations or conversion gains.
+
+## Data processing and optional network use
+
+This pack contains Markdown instructions and static metadata/assets. It has no executable code, network client, telemetry, embedded credentials, automatic provider login, or built-in MCP server. It does not initiate network requests simply by being installed. You can use supplied evidence without configuring a data-source connector; this does not mean the assistant runs locally. Your AI host may process prompts, attached files, screenshots, exports and generated output on its own cloud service according to its settings and policies.
+
+If you request live research or use an authorized tool, the host may send relevant search phrases or public URLs to web/search services and fetch public pages from their operators. Read-only connector calls may send approved property/account identifiers, report filters and date ranges to the configured provider and return report data to your AI host. If you separately request and approve testing an answer in another AI service, the selected service receives the approved prompt text. No plugin-owned server or separate Automations.app ingestion endpoint is configured by this pack.
+
+Use the minimum necessary data for each requested task. Authorizing a connector is not blanket permission to transfer private reports, customer records, credentials or business context to unrelated services. Do not send private evidence to a new external recipient without checking the user's permission and relevant data-use terms. Prefer redacted or synthetic examples and supplied evidence when live research is not needed.
 
 ## Install
 
