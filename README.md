@@ -1,10 +1,12 @@
-# SEO Toolkit & AI Visibility - Automations.app
+# SEO Toolkit & Audit - Automations.app
 
 **If this toolkit helps your work, give the repository a star ⭐.**
 
+![SEO Toolkit & Audit cover](https://raw.githubusercontent.com/email-marketing-skills-hub/seo-ai-visibility-toolkit/branded-showcase/assets/cover.svg)
+
 [Automations.app](https://automations.app/) · [MIT License](LICENSE)
 
-120 original, evidence-driven agent skills for search engine optimization (SEO), answer engine optimization (AEO), generative engine optimization (GEO), AI search visibility and commercial measurement. Each skill handles a specific decision or deliverable, from reconciling Search Console totals and debugging a mobile performance trace to validating a product offer, reviewing a documented AI citation, and preparing a scoped implementation ticket. The toolkit adds narrow execution and validation workflows alongside broad site audits rather than performing an unrestricted audit on every request.
+120 original, evidence-driven agent skills for SEO audits, technical and content SEO, organic search measurement, website performance and commercial measurement. The toolkit also retains supplementary answer-search and AI visibility workflows for existing users. Each skill handles a specific decision or deliverable, from reconciling Search Console totals and debugging a mobile performance trace to validating a product offer, reviewing a documented AI citation, and preparing a scoped implementation ticket. The toolkit adds narrow execution and validation workflows alongside broad site audits rather than performing an unrestricted audit on every request.
 
 Use supplied exports, public pages, screenshots, sanitized HTML and traces, content drafts, authorized aggregate reports or permitted read-only tools. No connector or paid data-source connection is required to use supplied evidence. The skills do not promise rankings, citations or conversion gains.
 
