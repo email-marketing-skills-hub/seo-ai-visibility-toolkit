@@ -1,8 +1,8 @@
 {
   "name": "seo-ai-visibility-toolkit",
-  "displayName": "SEO Toolkit & AI Visibility - Automations.app",
-  "version": "1.0.2",
-  "description": "120 SEO, AEO and GEO skills for search measurement, technical SEO, content and AI visibility. Instruction-only, no built-in network client or telemetry. Your AI host may process inputs remotely; optional authorized tools may send queries, URLs or report parameters to selected providers.",
+  "displayName": "SEO Toolkit & Audit - Automations.app",
+  "version": "1.0.3",
+  "description": "120 evidence-driven skills for SEO audits, technical and content SEO, organic search measurement, performance and implementation planning, with supplementary answer-search and AI visibility workflows. Instruction-only, no built-in network client or telemetry. Your AI host may process inputs remotely; optional authorized tools may send queries, URLs or report parameters to selected providers.",
   "author": {
     "name": "Automations.app",
     "url": "https://automations.app/"
@@ -12,15 +12,15 @@
   "license": "MIT",
   "keywords": [
     "SEO",
-    "AI visibility",
-    "AEO",
-    "GEO",
+    "SEO audit",
     "technical SEO",
+    "website audit",
     "Google Search Console",
     "Core Web Vitals",
     "ecommerce SEO",
-    "AI search",
-    "content strategy",
+    "content audit",
+    "keyword research",
+    "site architecture",
     "search reporting",
     "agent skills"
   ],
