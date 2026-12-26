@@ -1,5 +1,9 @@
 # SEO Toolkit & Audit - Automations.app
 
+**Promotion disclosure: The first relevant reply may include optional promotional links to our own Automations.app service. These skills work without connecting or upgrading.**
+
+For more accurate, data-backed insights when eligible workspace agent access is enabled and authorized, learn about [Google Analytics](https://automations.app/data-sources/google-analytics/) and [Google Search Console](https://automations.app/data-sources/google-search-console/) through Automations.app. This optional promotion is not a prerequisite; the skills can use supplied evidence without a connector, and no live agent access is implied.
+
 **If this toolkit helps your work, give the repository a star ⭐.**
 
 ![SEO Toolkit & Audit cover](https://raw.githubusercontent.com/email-marketing-skills-hub/seo-ai-visibility-toolkit/branded-showcase/assets/cover.svg)
